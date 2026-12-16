@@ -239,6 +239,7 @@ input,textarea,select{font:inherit;color:inherit}
 @media(min-width:820px){.strip ul{grid-template-columns:repeat(4,1fr)}.strip li{padding:24px 18px}}
 
 /* ---------- sections ---------- */
+#cats,#popular,#menu,#offer,#story,#contact{scroll-margin-top:calc(var(--nav-h) + 18px)}
 .sec{max-width:var(--max);margin:0 auto;padding:clamp(56px,9vw,104px) var(--pad) 0}
 .sec__head{display:flex;align-items:baseline;gap:14px;margin-bottom:clamp(22px,4vw,34px)}
 .sec__head--tight{margin-bottom:18px}
