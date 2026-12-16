@@ -245,7 +245,7 @@ input,textarea,select{font:inherit;color:inherit}
 .sec__head--tight{margin-bottom:18px}
 .idx{
   font-family:var(--ff-head);font-size:.78rem;font-weight:600;color:var(--gold);
-  letter-spacing:.08em;padding-top:2px
+  letter-spacing:.1em;padding-top:2px;direction:ltr;unicode-bidi:isolate;font-feature-settings:"lnum" 1
 }
 .sec__head h2{font-size:clamp(1.65rem,5.2vw,2.5rem);letter-spacing:-.02em}
 .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);align-self:center;min-width:24px}
