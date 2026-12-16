@@ -1,0 +1,6 @@
+node_modules/
+shots/
+cap.js
+cap2.js
+get.sh
+*.log

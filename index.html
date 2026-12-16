@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إمبِر · EMBER — مشويات ومطبخ، توصيل داخل القاهرة</title>
+<meta name="description" content="إمبِر — مشويات على الفحم، برجر وبيتزا ومكرونة. من الفحم للسفرة. توصيل داخل القاهرة.">
+<meta name="theme-color" content="#100E0C">
+<meta property="og:title" content="إمبِر · EMBER — من الفحم للسفرة">
+<meta property="og:description" content="مشويات على الفحم، برجر على الطلب، وبيتزا من الفرن. توصيل داخل القاهرة.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23100E0C'/%3E%3Cpath d='M16 6c2.6 4.6 6.4 6 6.4 11a6.4 6.4 0 0 1-12.8 0c0-2.4 1-3.9 2.6-5.2-.2 2.3.9 3.7 2.2 4-1.2-3.6-.2-7 1.6-9.8z' fill='%23C58B3C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=Tajawal:wght@400;500;700&family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#menu">تخطَّ إلى المنيو</a>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="#top" aria-label="إمبِر — الرئيسية">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c3 5.2 7.2 6.8 7.2 12.4A7.2 7.2 0 0 1 8.8 15.4c0-2.7 1.1-4.4 2.9-5.9-.2 2.6 1 4.2 2.5 4.5C12.8 9.9 14 6.2 16 3z"/></svg>
+      <span class="brand__txt"><span class="brand__ar">إمبِر</span><span class="brand__en">EMBER</span></span>
+    </a>
+    <nav class="nav__links" aria-label="التنقل الرئيسي">
+      <a href="#top" class="is-active">الرئيسية</a>
+      <a href="#menu">المنيو</a>
+      <a href="#offer">العروض</a>
+      <a href="#story">حكايتنا</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="nav__acts">
+      <button class="iconbtn" id="accountBtn" aria-label="الحساب">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2.2-7 5v1h14v-1c0-2.8-3-5-7-5Z"/></svg>
+        <span class="iconbtn__txt" id="accountLabel">دخول</span>
+      </button>
+      <button class="iconbtn iconbtn--cart" id="cartBtn" aria-label="السلة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h2.2l1 12.2a2 2 0 0 1-2 2.2H5.8a2 2 0 0 1-2-2.2L4.8 8H7Zm2 0h6V7a3 3 0 0 0-6 0v1Z"/></svg>
+        <span class="badge" id="cartCount" hidden>٠</span>
+      </button>
+      <button class="iconbtn iconbtn--menu" id="navToggle" aria-label="القايمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mobileMenu" hidden>
+  <nav aria-label="التنقل على الموبايل">
+    <a href="#top">الرئيسية</a>
+    <a href="#menu">المنيو</a>
+    <a href="#offer">العروض</a>
+    <a href="#story">حكايتنا</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <div class="mnav__foot">
+    <a class="btn btn--gold btn--full" href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب على واتساب</a>
+    <p>توصيل داخل القاهرة · ٠١٠٠٠٠٠٠٠٠٠</p>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-label="إمبِر">
+    <div class="hero__media">
+      <img src="img/hero.webp" alt="برجر إمبِر بلحمة مشوية وجبنة سايحة" width="1200" height="1800" fetchpriority="high">
+    </div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__in">
+      <div class="hero__body">
+        <p class="kicker"><span class="dot"></span> مشويات ومطبخ · القاهرة</p>
+        <h1>من الفحم <em>للسفرة</em></h1>
+        <p class="hero__sub">كباب وكفتة وشيش طاووق على فحم طبيعي، برجر بيتعملك على الطلب، وبيتزا من الفرن الحجري. كل حاجة تتحضّر بعد ما تطلبها.</p>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="#menu">اطلب دلوقتي</a>
+          <a class="btn btn--ghost" href="#menu">شوف المنيو</a>
+        </div>
+        <a class="hero__badge" href="#offer">
+          <span class="hero__badge-t">عرض العيلة</span>
+          <span class="hero__badge-v">وفّر ٢٥٠ ج.م</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="معلومات سريعة">
+    <ul>
+      <li><span class="strip__k">فحم طبيعي</span><span class="strip__v">١٠٠٪ شوي على الفحم</span></li>
+      <li><span class="strip__k">توصيل</span><span class="strip__v">٤٥ دقيقة داخل القاهرة</span></li>
+      <li><span class="strip__k">الدفع</span><span class="strip__v">كاش عند الاستلام</span></li>
+      <li><span class="strip__k">المطبخ</span><span class="strip__v">تتبيل طازة كل يوم</span></li>
+    </ul>
+  </section>
+
+  <section class="sec sec--cats" id="cats">
+    <header class="sec__head">
+      <span class="idx">٠١</span>
+      <h2>الأقسام</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="sec__note">٨ أقسام</span>
+    </header>
+    <div class="cats" id="catsRow" role="tablist" aria-label="أقسام المنيو"></div>
+  </section>
+
+  <section class="sec" id="popular">
+    <header class="sec__head">
+      <span class="idx">٠٢</span>
+      <h2>الأكثر طلبًا</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </header>
+    <div class="pop" id="popRow"></div>
+  </section>
+
+  <section class="offer" id="offer" aria-label="عرض العيلة">
+    <div class="offer__media">
+      <img src="img/offer-family.webp" alt="طبق مشويات مشكل يكفي ٤ أفراد" width="1000" height="667" loading="lazy" decoding="async">
+    </div>
+    <div class="offer__body">
+      <p class="kicker kicker--wine"><span class="dot dot--wine"></span> عرض محدود</p>
+      <h2>عرض العيلة</h2>
+      <p class="offer__desc">مشويات مشكل لـ ٤ أفراد: كباب، كفتة، شيش طاووق، وفراخ مشوية على الفحم، مع عيش بلدي وسلطات وتحصيلة.</p>
+      <div class="offer__price">
+        <span class="offer__now" id="offerNow">٩٥٠ <small>ج.م</small></span>
+        <span class="offer__was">١٢٠٠ ج.م</span>
+        <span class="offer__save">وفّر ٢٥٠ ج.م</span>
+      </div>
+      <button class="btn btn--gold" id="addOffer">أضف العرض للسلة</button>
+    </div>
+  </section>
+
+  <section class="sec" id="menu">
+    <header class="sec__head">
+      <span class="idx">٠٣</span>
+      <h2>المنيو</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="sec__note" id="menuCount"></span>
+    </header>
+
+    <div class="menu__tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+        <input type="search" id="search" placeholder="دوّر على صنف… كباب، برجر، تشيز كيك" autocomplete="off" aria-label="بحث في المنيو">
+        <button type="button" id="searchClear" aria-label="مسح البحث" hidden>&times;</button>
+      </label>
+      <div class="chips" id="chipsRow" role="tablist" aria-label="فلترة الأقسام"></div>
+    </div>
+
+    <div class="menu__grid" id="menuGrid"></div>
+    <p class="empty" id="emptyState" hidden>مفيش صنف بالاسم ده. جرّب كلمة تانية أو اختار قسم تاني.</p>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story__media">
+      <figure class="story__fig story__fig--a">
+        <img src="img/about-grill.webp" alt="الشوي على الفحم في مطبخ إمبِر" width="800" height="1422" loading="lazy" decoding="async">
+      </figure>
+      <figure class="story__fig story__fig--b">
+        <img src="img/about-interior.webp" alt="صالة إمبِر بإضاءة دافية" width="800" height="1200" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <div class="story__body">
+      <header class="sec__head sec__head--tight">
+        <span class="idx">٠٤</span>
+        <h2>حكايتنا</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+      <p class="story__lead">إمبِر بدأت من شواية واحدة. النار والفحم لسه هما أساس كل حاجة بنعملها.</p>
+      <p>بنشوي على فحم طبيعي مش غاز، وبنتبّل اللحمة والفراخ كل يوم الصبح. البرجر بيتشكّل ويتشوى بعد ما تطلبه، مش قبلها. العيش البلدي بنجيبه طازة من الفرن كل يوم، والصوصات كلها معمولة في المطبخ.</p>
+      <p>المنيو صغير عن قصد: كل صنف بنقدر نعمله صح، مفيش صنف على القايمة لمجرد إنه موجود.</p>
+      <ul class="story__stats">
+        <li><strong>١٤</strong><span>صنف على المنيو</span></li>
+        <li><strong>٤٥</strong><span>دقيقة للتوصيل</span></li>
+        <li><strong>١٠٠٪</strong><span>فحم طبيعي</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <header class="sec__head">
+      <span class="idx">٠٥</span>
+      <h2>تواصل</h2>
+      <span class="rule" aria-hidden="true"></span>
+    </header>
+    <div class="contact__grid">
+      <div class="contact__card">
+        <span class="contact__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11a2.5 2.5 0 0 0 0-4.5Z"/></svg></span>
+        <h3>العنوان</h3>
+        <p>مدينة نصر، القاهرة</p>
+        <a href="https://maps.google.com/?q=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+      </div>
+      <div class="contact__card">
+        <span class="contact__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm1 4v5.2l3.6 2.1-.9 1.6L11 13.2V7h2Z"/></svg></span>
+        <h3>المواعيد</h3>
+        <p>يوميًا من ١٢ الظهر<br>لحد ٢ بعد منتصف الليل</p>
+      </div>
+      <div class="contact__card">
+        <span class="contact__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5c.6-.2 1.2.1 1.5.6l1.6 2.8c.3.5.2 1.1-.2 1.5l-1 1a12 12 0 0 0 5.1 5.1l1-1c.4-.4 1-.5 1.5-.2l2.8 1.6c.5.3.8.9.6 1.5l-.7 2.4c-.2.6-.7 1-1.3 1C10.3 20.4 3.6 13.7 3.2 6.2c0-.6.4-1.1 1-1.3l2.4-.7Z"/></svg></span>
+        <h3>الطلبات</h3>
+        <p><a href="tel:+201000000000" dir="ltr">010 0000 0000</a></p>
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب على واتساب</a>
+      </div>
+      <div class="contact__card">
+        <span class="contact__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h13v9H3V5Zm14 3h3l2 3v3h-5V8ZM6 18.5A2.5 2.5 0 1 1 8.5 16 2.5 2.5 0 0 1 6 18.5Zm11 0A2.5 2.5 0 1 1 19.5 16 2.5 2.5 0 0 1 17 18.5Z"/></svg></span>
+        <h3>التوصيل</h3>
+        <p>داخل القاهرة · ٣٠ ج.م<br>الطلب من ١٠٠ ج.م</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <div class="foot__brand">
+      <a class="brand brand--foot" href="#top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c3 5.2 7.2 6.8 7.2 12.4A7.2 7.2 0 0 1 8.8 15.4c0-2.7 1.1-4.4 2.9-5.9-.2 2.6 1 4.2 2.5 4.5C12.8 9.9 14 6.2 16 3z"/></svg>
+        <span class="brand__txt"><span class="brand__ar">إمبِر</span><span class="brand__en">EMBER</span></span>
+      </a>
+      <p>مشويات ومطبخ. من الفحم للسفرة.</p>
+      <div class="foot__social">
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="واتساب">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4.6-3.1 10 10 0 0 1-1.7-2.8c-.2-.6 0-1.2.3-1.6l.6-.7c.2-.2.5-.2.7.1l.9 1.5c.1.3.1.5 0 .7l-.4.6c-.1.2-.1.4 0 .6a8 8 0 0 0 3 2.9c.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.8c.3.1.4.4.3.8Z"/></svg>
+        </a>
+        <a href="tel:+201000000000" aria-label="اتصال">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5c.6-.2 1.2.1 1.5.6l1.6 2.8c.3.5.2 1.1-.2 1.5l-1 1a12 12 0 0 0 5.1 5.1l1-1c.4-.4 1-.5 1.5-.2l2.8 1.6c.5.3.8.9.6 1.5l-.7 2.4c-.2.6-.7 1-1.3 1C10.3 20.4 3.6 13.7 3.2 6.2c0-.6.4-1.1 1-1.3l2.4-.7Z"/></svg>
+        </a>
+        <a href="https://maps.google.com/?q=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="الموقع">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11a2.5 2.5 0 0 0 0-4.5Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot__col">
+      <h4>الموقع</h4>
+      <a href="#top">الرئيسية</a>
+      <a href="#menu">المنيو</a>
+      <a href="#offer">العروض</a>
+      <a href="#story">حكايتنا</a>
+    </div>
+    <div class="foot__col">
+      <h4>الطلبات</h4>
+      <a href="https://wa.me/201000000000" target="_blank" rel="noopener">واتساب</a>
+      <a href="tel:+201000000000" dir="ltr">010 0000 0000</a>
+      <p>توصيل داخل القاهرة</p>
+      <p>١٢ الظهر – ٢ صباحًا</p>
+    </div>
+    <div class="foot__col">
+      <h4>الأقسام</h4>
+      <a href="#menu" data-cat-link="grill">مشويات</a>
+      <a href="#menu" data-cat-link="burger">برجر</a>
+      <a href="#menu" data-cat-link="pizza">بيتزا</a>
+      <a href="#menu" data-cat-link="dessert">حلويات</a>
+    </div>
+  </div>
+  <div class="foot__bar">
+    <p>© ٢٠٢٦ إمبِر · كل الحقوق محفوظة</p>
+    <p>الأسعار بالجنيه المصري وتشمل الضريبة</p>
+  </div>
+</footer>
+
+<!-- السلة -->
+<aside class="drawer" id="cartDrawer" aria-label="السلة" aria-hidden="true">
+  <header class="drawer__head">
+    <h2>السلة <span id="cartTitleCount"></span></h2>
+    <button class="iconbtn" id="cartClose" aria-label="قفل السلة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <div class="drawer__body" id="cartBody"></div>
+  <footer class="drawer__foot" id="cartFoot" hidden>
+    <div class="sum"><span>الإجمالي الفرعي</span><b id="sumSub">٠</b></div>
+    <div class="sum"><span>التوصيل</span><b id="sumFee">٠</b></div>
+    <div class="sum sum--total"><span>الإجمالي</span><b id="sumTotal">٠</b></div>
+    <button class="btn btn--gold btn--full" id="toCheckout">إتمام الطلب</button>
+    <p class="drawer__note">توصيل داخل القاهرة · الدفع كاش عند الاستلام</p>
+  </footer>
+</aside>
+
+<!-- تفاصيل الصنف -->
+<div class="sheet" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="dishTitle" hidden>
+  <div class="sheet__panel sheet__panel--dish">
+    <button class="sheet__x" data-close aria-label="قفل">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="dishview__media"><img id="dishImg" alt="" width="760" height="760"></div>
+    <div class="dishview__body">
+      <p class="dishview__cat" id="dishCat"></p>
+      <h2 id="dishTitle"></h2>
+      <div class="dishview__meta">
+        <span class="stars" id="dishStars"></span>
+        <span class="avail"><i></i> متوفر دلوقتي</span>
+      </div>
+      <p class="dishview__desc" id="dishDesc"></p>
+      <div class="dishview__ing">
+        <h3>المكونات</h3>
+        <p id="dishIng"></p>
+      </div>
+      <div class="dishview__extras">
+        <h3>إضافات</h3>
+        <div id="dishExtras"></div>
+      </div>
+      <div class="dishview__foot">
+        <div class="qty" role="group" aria-label="الكمية">
+          <button type="button" data-q="-1" aria-label="أقل">−</button>
+          <output id="dishQty">١</output>
+          <button type="button" data-q="1" aria-label="أكتر">+</button>
+        </div>
+        <button class="btn btn--gold" id="dishAdd">أضف للسلة · <span id="dishPrice"></span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- إتمام الطلب -->
+<div class="sheet" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+  <div class="sheet__panel">
+    <button class="sheet__x" data-close aria-label="قفل">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div id="checkoutView">
+      <h2 id="coTitle">بيانات التوصيل</h2>
+      <p class="sheet__sub">هنكلّمك على الرقم ده قبل ما الطلب يطلع.</p>
+      <form id="checkoutForm" novalidate>
+        <label class="field"><span>الاسم</span><input name="name" type="text" autocomplete="name" required placeholder="اسمك"></label>
+        <label class="field"><span>الموبايل</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="01xxxxxxxxx" dir="ltr"></label>
+        <label class="field"><span>العنوان</span><textarea name="address" rows="2" required placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></textarea></label>
+        <label class="field"><span>ملاحظات (اختياري)</span><input name="notes" type="text" placeholder="مثلًا: من غير بصل"></label>
+        <fieldset class="pay">
+          <legend>طريقة الدفع</legend>
+          <label class="pay__opt is-on"><input type="radio" name="pay" value="cod" checked><span>كاش عند الاستلام</span></label>
+          <label class="pay__opt"><input type="radio" name="pay" value="whatsapp"><span>أدبّر الدفع على واتساب</span></label>
+        </fieldset>
+        <div class="co__sum" id="coSum"></div>
+        <p class="form__err" id="formErr" role="alert" hidden></p>
+        <button class="btn btn--gold btn--full" type="submit">تأكيد الطلب</button>
+      </form>
+    </div>
+    <div id="doneView" hidden>
+      <div class="done">
+        <span class="done__mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h2>طلبك وصلنا</h2>
+        <p>رقم الطلب <b id="orderNo" dir="ltr"></b></p>
+        <p class="done__eta">التوصيل المتوقع ٤٥–٦٠ دقيقة</p>
+        <div class="done__sum" id="doneSum"></div>
+        <a class="btn btn--gold btn--full" id="waOrder" href="#" target="_blank" rel="noopener">ابعت الطلب على واتساب</a>
+        <button class="btn btn--ghost btn--full" id="doneClose">تمام</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- الحساب -->
+<div class="sheet" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accTitle" hidden>
+  <div class="sheet__panel sheet__panel--sm">
+    <button class="sheet__x" data-close aria-label="قفل">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div id="accForm">
+      <h2 id="accTitle">دخول / تسجيل</h2>
+      <p class="sheet__sub">اسمك ورقمك بس، وهنفتكرهم معاك على الجهاز ده.</p>
+      <form id="accountForm" novalidate>
+        <label class="field"><span>الاسم</span><input name="name" type="text" autocomplete="name" required placeholder="اسمك"></label>
+        <label class="field"><span>الموبايل</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="01xxxxxxxxx" dir="ltr"></label>
+        <p class="form__err" id="accErr" role="alert" hidden></p>
+        <button class="btn btn--gold btn--full" type="submit">دخول</button>
+      </form>
+    </div>
+    <div id="accDone" hidden>
+      <h2>أهلًا <span id="accName"></span></h2>
+      <p class="sheet__sub" id="accPhone"></p>
+      <button class="btn btn--ghost btn--full" id="accLogout">تسجيل خروج</button>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
